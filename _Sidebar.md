@@ -6,9 +6,9 @@
 
 模型微调
 
-推理加速
-  基于tensorRT-LLM加速
-  基于vLLM加速
+推理加速  
+  基于tensorRT-LLM加速  
+  基于vLLM加速  
 第三方适配
 
 应用案例
