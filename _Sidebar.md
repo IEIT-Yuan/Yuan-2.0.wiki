@@ -14,4 +14,4 @@
 
 - 应用案例
 
-- 共训计划
+- [共训计划](https://github.com/IEIT-Yuan/Yuan-2.0/wiki/%E5%85%B1%E8%AE%AD%E8%AE%A1%E5%88%92)
