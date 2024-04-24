@@ -1,5 +1,6 @@
 # Welcome to the Yuan-2.0 wiki!
 ## 持续更新🔥🔥🔥
+- [2024-04-23] [新版 2B 模型发布：Yuan2-2B-Mars-hf](https://huggingface.co/IEITYuan/Yuan2-2B-Mars-hf)：模型新增Java、C++、Go编程语言的代码生成能力;支持通过调用API工具进行数值计算，并在输出内容方面进行安全性增强，以及强化模型价值观对齐能力。同时发布GGUF版本 [Yuan2-2B-Mars-hf-GGUF](https://huggingface.co/IEITYuan/Yuan2-2B-Mars-hf-GGUF)，支持使用CPU、GPU、iGPU（Intel AI PC）进行推理加速。
 - [2024-03-29] [增加用vLLM部署2B模型](https://github.com/IEI-mjx/Yuan-2.0/blob/main/3rdparty/vllm/README_yuan_vllm.md),详请参见本页中的章节
 - [2024-02-29] [新版 2B 模型发布：Yuan2-2B-Februa-hf](https://huggingface.co/IEITYuan/Yuan2-2B-Februa-hf)：新版本的Yuan2-2B模型在数学、代码任务精度上均取得了明显提升。具体评测结果，HumanEval精度从 61.5% 提升至 62.8%，GSM8K的测试精度从 70.2% 提升至 77.7% 。
 - [2024-02-04] [增加用 TensorRT-LLM & Triton Server 部署2B模型](https://github.com/IEI-mjx/Yuan-2.0/blob/main/3rdparty/TensorRT-LLM/README_Yuan.md),详请参见本页中的章节
